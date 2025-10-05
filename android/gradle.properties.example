@@ -1,0 +1,23 @@
+# Android Gradle Properties
+# This file configures Gradle settings for Android builds
+
+# AndroidX Migration
+android.useAndroidX=true
+android.enableJetifier=true
+
+# Gradle Performance
+org.gradle.jvmargs=-Xmx2048m -XX:MaxMetaspaceSize=512m
+org.gradle.parallel=true
+org.gradle.caching=true
+org.gradle.configureondemand=true
+
+# Release Signing (Local Development)
+# Uncomment and fill these values for local release builds
+# Never commit these values to Git!
+
+# KEYSTORE_PASSWORD=your_keystore_password_here
+# KEY_ALIAS=chatter-pro-key
+# KEY_PASSWORD=your_key_password_here
+
+# Note: For CI/CD, these values should be set as GitHub Secrets
+# and environment variables, not in this file.
